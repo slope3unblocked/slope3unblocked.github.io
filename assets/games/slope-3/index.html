@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#080b15">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' blob: data:; script-src 'self' 'unsafe-eval' 'unsafe-inline' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self' blob:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'">
+<title>Slope 3</title>
+<style>
+*{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#080b15;color:#f5f4fc;font:16px/1.5 system-ui,sans-serif}#unity-container{position:absolute;inset:0}#unity-canvas{display:block;width:100%;height:100%;background:#080b15;outline:0}#loadingBlock{position:absolute;inset:0;display:grid;place-content:center;padding:24px;background:#080b15;text-align:center;z-index:2}#loadingBlock[hidden]{display:none}h1{font-size:clamp(25px,5vw,42px);margin:0 0 14px}progress{appearance:none;width:min(320px,72vw);height:8px;border:0;border-radius:9px;overflow:hidden;background:#232637}progress::-webkit-progress-bar{background:#232637}progress::-webkit-progress-value{background:#c6ff5f}progress::-moz-progress-bar{background:#c6ff5f}p{margin:14px auto 0;max-width:440px;color:#d8d3e4;font-size:14px}#status[role=alert]{color:#ffb9ca}
+</style>
+</head>
+<body>
+<div id="unity-container"><canvas id="unity-canvas" tabindex="0" aria-label="Slope 3 game"></canvas></div>
+<div id="loadingBlock"><div><h1>Slope 3</h1><progress id="progress" max="1" value="0" aria-label="Loading game files"></progress><p id="status" role="status">Loading game files…</p></div></div>
+<script id="gmsoft-jssdk" src="local-services.js?v=12"></script>
+<script src="local-leaderboard.js?v=13"></script>
+<script src="Build/slope-3-v25020303.loader.js"></script>
+<script src="start.js"></script>
+</body>
+</html>
